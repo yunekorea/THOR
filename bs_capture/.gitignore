@@ -1,0 +1,5 @@
+# Capture data (ciphertexts, decrypted messages, logs: ~17 GB) stays local.
+*
+!.gitignore
+!*.py
+!*.sh
